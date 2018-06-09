@@ -1,1 +1,1 @@
-[https://wsec.github.io/](https://wsec.github.io/)
+[https://wsec.gitlab.io/](https://wsec.gitlab.io/)
