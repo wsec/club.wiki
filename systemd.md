@@ -1,4 +1,4 @@
-https://twlinux.github.io/2017-10-24-sysadmin/
+https://wsec.github.io/2017-10-24-sysadmin/
 
 Systemd is the default [`init`](http://www.tldp.org/LDP/intro-linux/html/sect_04_02.html) solution for many modern Linux distros. It manages **daemons** (background services).
 
