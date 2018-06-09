@@ -16,7 +16,7 @@ iptables -t nat -A PREROUTING -p tcp --destination-port 80 -j REDIRECT -–to-po
 
 #### 2. Establish a MitM. 
 
-https://github.com/jennydaman/twlinux/wiki/Man-in-the-Middle-(MitM)-Attack-%E2%80%93-ARP-Poisoning
+https://github.com/wsec/wiki/Man-in-the-Middle-(MitM)-Attack-%E2%80%93-ARP-Poisoning
 
 #### 3. Exploit using sslstrip
 
